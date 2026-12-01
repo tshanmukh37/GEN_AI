@@ -1,0 +1,15 @@
+LANGCHAIN_LLM
+
+
+
+.venv	Stores your project's Python environment
+
+.env.example	Example API-key configuration
+
+.python-version	Specifies Python 3.14
+
+main.py	Your Python and LangChain code
+
+pyproject.toml	Project dependencies
+
+uv.lock	Exact resolved package versions
