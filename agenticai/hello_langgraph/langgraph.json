@@ -1,6 +1,10 @@
+
 {
   "dependencies": ["."],
   "graphs": {
-    "agent_1": "hello_agent_1:graph"
-  }
+    "agent_1": "./hello_agent_1.py:graph",
+    "interest_agent": "./interest_agent.py:graph"
+  },
+  "env": ".env"
 }
+
