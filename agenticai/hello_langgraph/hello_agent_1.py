@@ -16,7 +16,7 @@ class OperationState(TypedDict):
 
 # Node functions (outside the class)
 def add(state: OperationState) -> OperationState:
-    time.sleep(1)  # Simulating a delay for the operation
+    time.sleep(2)  # Simulating a delay for the operation
     state['sum'] = state['a'] + state['b']
     return state
 
@@ -44,9 +44,12 @@ state_graph.add_node("subtract", subtract)
 # Defining edges for direction 
 
 state_graph.add_edge(START, "add")
-state_graph.add_edge("add", "multiply")
-state_graph.add_edge("multiply", "subtract")
+state_graph.add_edge(START, "multiply")
+state_graph.add_edge(START, "subtract")
+state_graph.add_edge("add", END)
+state_graph.add_edge("multiply", END)
 state_graph.add_edge("subtract", END)
+
 
 # Compile the graph
 
