@@ -4,7 +4,8 @@
   "graphs": {
     "hello_agent_1": "./hello_agent_1.py:graph",
     "interest_agent": "./interest_agent.py:graph",
-    "explainer_state": "./explainer_state.py:graph"
+    "explainer_state": "./explainer_state.py:graph",
+    "messages_with_tool": "./messages_with_tools.py:graph"
   },
   "env": ".env"
 }
